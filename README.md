@@ -89,6 +89,6 @@ Ouvrez ensuite `doc/_build/html/index.html` dans un navigateur web pour consulte
 ## Remerciements
 Merci d’avoir pris le temps de lire cette documentation. Ce projet nous a permis de mettre en pratique les bonnes pratiques d'ingénierie logicielle appliquées à la Data Science, du packaging distributif à la documentation automatisée. Bonne exploration du code source !
 
-Djibril DAHOUB
-Adem BOUNAIDJA RACHEDI
+Djibril DAHOUB </br>
+Adem BOUNAIDJA RACHEDI </br>
 Neil FERDJOUKH
